@@ -1,0 +1,24 @@
+# Môi trường Python và cache
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Dữ liệu tải riêng, Pipeline và kết quả thực nghiệm
+/du_lieu/*
+!/du_lieu/NGUON_DU_LIEU.md
+/mo_hinh/
+/ket_qua/
+/ket_qua_*/
+*.joblib
+*.pkl
+*.safetensors
+
+# Thiết lập máy cá nhân
+.env
+.env.*
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
